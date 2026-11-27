@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="923.7pt" height="533.88pt" viewBox="0 0 923.7 533.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T16:53:19.051757</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 533.88 
+L 923.7 533.88 
+L 923.7 0 
+L 0 0 
+z
+" style="fill: #faf8f4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 123.12 228.448615 
+L 904.32 228.448615 
+L 904.32 63.144 
+L 123.12 63.144 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 123.12 228.448615 
+L 123.12 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="123.12" y="242.448615" transform="rotate(-0 123.12 242.448615)">1750</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 253.32 228.448615 
+L 253.32 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="253.32" y="242.448615" transform="rotate(-0 253.32 242.448615)">1800</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 383.52 228.448615 
+L 383.52 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="383.52" y="242.448615" transform="rotate(-0 383.52 242.448615)">1850</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 513.72 228.448615 
+L 513.72 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="513.72" y="242.448615" transform="rotate(-0 513.72 242.448615)">1900</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 643.92 228.448615 
+L 643.92 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="643.92" y="242.448615" transform="rotate(-0 643.92 242.448615)">1950</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 774.12 228.448615 
+L 774.12 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="774.12" y="242.448615" transform="rotate(-0 774.12 242.448615)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 904.32 228.448615 
+L 904.32 63.144 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="904.32" y="242.448615" transform="rotate(-0 904.32 242.448615)">2050</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 123.12 224.205426 
+L 904.32 224.205426 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="229.455426" transform="rotate(-0 119.62 229.455426)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 123.12 192.725357 
+L 904.32 192.725357 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_9">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="197.975357" transform="rotate(-0 119.62 197.975357)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 123.12 161.245288 
+L 904.32 161.245288 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_10">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="166.495288" transform="rotate(-0 119.62 166.495288)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 123.12 129.76522 
+L 904.32 129.76522 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="135.01522" transform="rotate(-0 119.62 135.01522)">30</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 123.12 98.285151 
+L 904.32 98.285151 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_12">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="103.535151" transform="rotate(-0 119.62 103.535151)">40</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_25">
+      <path d="M 123.12 66.805082 
+L 904.32 66.805082 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26"/>
+     <g id="text_13">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="72.055082" transform="rotate(-0 119.62 72.055082)">50</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="99.597" y="145.796308" transform="rotate(-90 99.597 145.796308)">% of appointments that decade</text>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <path d="M 149.16 163.197369 
+L 175.2 161.047466 
+L 201.24 168.776072 
+L 227.28 173.074291 
+L 253.32 175.530042 
+L 279.36 161.297903 
+L 305.4 171.094656 
+L 331.44 177.602022 
+L 357.48 184.410175 
+L 383.52 172.726001 
+L 409.56 166.805124 
+L 435.6 166.241613 
+L 461.64 175.542572 
+L 487.68 177.793365 
+L 513.72 181.673014 
+L 539.76 177.676194 
+L 565.8 183.660106 
+L 591.84 190.617066 
+L 617.88 202.01505 
+L 643.92 206.475613 
+L 669.96 206.321387 
+L 696 204.669178 
+L 722.04 203.178962 
+L 748.08 199.381335 
+L 774.12 198.067223 
+L 800.16 194.498362 
+L 826.2 194.235957 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 149.16 190.894821 
+L 175.2 179.093226 
+L 201.24 142.634366 
+L 227.28 122.919576 
+L 253.32 110.308964 
+L 279.36 140.723046 
+L 305.4 152.85822 
+L 331.44 162.804933 
+L 357.48 157.402413 
+L 383.52 168.390674 
+L 409.56 178.942252 
+L 435.6 188.300443 
+L 461.64 188.103087 
+L 487.68 193.841462 
+L 513.72 198.298792 
+L 539.76 205.1899 
+L 565.8 206.172756 
+L 591.84 209.45031 
+L 617.88 210.473116 
+L 643.92 211.881453 
+L 669.96 210.367124 
+L 696 208.327155 
+L 722.04 206.015842 
+L 748.08 203.151675 
+L 774.12 203.103345 
+L 800.16 199.893201 
+L 826.2 200.145291 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 149.16 218.098727 
+L 175.2 220.934769 
+L 201.24 216.547759 
+L 227.28 213.63111 
+L 253.32 207.458547 
+L 279.36 206.974655 
+L 305.4 200.377846 
+L 331.44 198.478596 
+L 357.48 195.453429 
+L 383.52 196.337508 
+L 409.56 192.967966 
+L 435.6 186.168376 
+L 461.64 174.679979 
+L 487.68 158.941089 
+L 513.72 153.193247 
+L 539.76 155.264326 
+L 565.8 151.621543 
+L 591.84 129.364809 
+L 617.88 97.208205 
+L 643.92 75.361427 
+L 669.96 70.657846 
+L 696 74.376035 
+L 722.04 79.304702 
+L 748.08 83.953242 
+L 774.12 92.407704 
+L 800.16 105.422624 
+L 826.2 112.208303 
+" clip-path="url(#p52e9ff6d0f)" style="fill: none; stroke: #00b894; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 123.12 228.448615 
+L 904.32 228.448615 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1b18" x="834.012" y="191.886022" transform="rotate(-0 834.012 191.886022)">Germany</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1b18" x="834.012" y="203.156791" transform="rotate(-0 834.012 203.156791)">France</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1b18" x="834.012" y="115.219803" transform="rotate(-0 834.012 115.219803)">United States</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="123.12" y="57.144" transform="rotate(-0 123.12 57.144)">Where mathematicians held jobs (employer country, 3-decade rolling share)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 123.12 473.4 
+L 227.97906 473.4 
+L 227.97906 323.123077 
+L 123.12 323.123077 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_30">
+      <path d="M 123.12 473.4 
+L 123.12 323.123077 
+" clip-path="url(#p8ef930b44a)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_19">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="123.12" y="487.4" transform="rotate(-0 123.12 487.4)">0</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_32">
+      <path d="M 173.052886 473.4 
+L 173.052886 323.123077 
+" clip-path="url(#p8ef930b44a)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_20">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="173.052886" y="487.4" transform="rotate(-0 173.052886 487.4)">5</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_34">
+      <path d="M 222.985772 473.4 
+L 222.985772 323.123077 
+" clip-path="url(#p8ef930b44a)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35"/>
+     <g id="text_21">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="222.985772" y="487.4" transform="rotate(-0 222.985772 487.4)">10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_36"/>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="463.250549" transform="rotate(-0 119.62 463.250549)">French Academy of Scien…</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_37"/>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="438.854945" transform="rotate(-0 119.62 438.854945)">University of Padua</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_38"/>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="414.459341" transform="rotate(-0 119.62 414.459341)">University of Bologna</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_39"/>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="390.063736" transform="rotate(-0 119.62 390.063736)">Gresham College</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_40"/>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="365.668132" transform="rotate(-0 119.62 365.668132)">Leiden University</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_41"/>
+     <g id="text_27">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="119.62" y="341.272527" transform="rotate(-0 119.62 341.272527)">Collège de France</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 123.12 466.569231 
+L 183.039463 466.569231 
+L 183.039463 451.931868 
+L 123.12 451.931868 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 123.12 442.173626 
+L 193.02604 442.173626 
+L 193.02604 427.536264 
+L 123.12 427.536264 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 123.12 417.778022 
+L 193.02604 417.778022 
+L 193.02604 403.140659 
+L 123.12 403.140659 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 123.12 393.382418 
+L 203.012617 393.382418 
+L 203.012617 378.745055 
+L 123.12 378.745055 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 123.12 368.986813 
+L 203.012617 368.986813 
+L 203.012617 354.349451 
+L 123.12 354.349451 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 123.12 344.591209 
+L 222.985772 344.591209 
+L 222.985772 329.953846 
+L 123.12 329.953846 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 123.12 344.591209 
+L 222.985772 344.591209 
+L 222.985772 329.953846 
+L 123.12 329.953846 
+z
+" clip-path="url(#p8ef930b44a)" style="fill: #e4602a"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 123.12 473.4 
+L 227.97906 473.4 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="123.12" y="317.123077" transform="rotate(-0 123.12 317.123077)">17th century</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_13">
+    <path d="M 348.56698 473.4 
+L 453.42604 473.4 
+L 453.42604 323.123077 
+L 348.56698 323.123077 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_11">
+     <g id="line2d_42">
+      <path d="M 348.56698 473.4 
+L 348.56698 323.123077 
+" clip-path="url(#p17e99ea666)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43"/>
+     <g id="text_29">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="348.56698" y="487.4" transform="rotate(-0 348.56698 487.4)">0</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_44">
+      <path d="M 393.960513 473.4 
+L 393.960513 323.123077 
+" clip-path="url(#p17e99ea666)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_45"/>
+     <g id="text_30">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="393.960513" y="487.4" transform="rotate(-0 393.960513 487.4)">5</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_46">
+      <path d="M 439.354045 473.4 
+L 439.354045 323.123077 
+" clip-path="url(#p17e99ea666)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_47"/>
+     <g id="text_31">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="439.354045" y="487.4" transform="rotate(-0 439.354045 487.4)">10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_13">
+     <g id="line2d_48"/>
+     <g id="text_32">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="345.06698" y="463.250549" transform="rotate(-0 345.06698 463.250549)">University of Cambridge</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_49"/>
+     <g id="text_33">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="345.06698" y="438.854945" transform="rotate(-0 345.06698 438.854945)">Martin Luther Universit…</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_50"/>
+     <g id="text_34">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="345.06698" y="414.459341" transform="rotate(-0 345.06698 414.459341)">French Academy of Scien…</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_51"/>
+     <g id="text_35">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="345.06698" y="390.063736" transform="rotate(-0 345.06698 390.063736)">University of Göttingen</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_52"/>
+     <g id="text_36">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="345.06698" y="365.668132" transform="rotate(-0 345.06698 365.668132)">University of Padua</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_53"/>
+     <g id="text_37">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="345.06698" y="341.272527" transform="rotate(-0 345.06698 341.272527)">École polytechnique</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 348.56698 466.569231 
+L 430.275339 466.569231 
+L 430.275339 451.931868 
+L 348.56698 451.931868 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 348.56698 442.173626 
+L 430.275339 442.173626 
+L 430.275339 427.536264 
+L 348.56698 427.536264 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 348.56698 417.778022 
+L 430.275339 417.778022 
+L 430.275339 403.140659 
+L 348.56698 403.140659 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 348.56698 393.382418 
+L 430.275339 393.382418 
+L 430.275339 378.745055 
+L 348.56698 378.745055 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 348.56698 368.986813 
+L 439.354045 368.986813 
+L 439.354045 354.349451 
+L 348.56698 354.349451 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 348.56698 344.591209 
+L 448.432752 344.591209 
+L 448.432752 329.953846 
+L 348.56698 329.953846 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 348.56698 344.591209 
+L 448.432752 344.591209 
+L 448.432752 329.953846 
+L 348.56698 329.953846 
+z
+" clip-path="url(#p17e99ea666)" style="fill: #e4602a"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 348.56698 473.4 
+L 453.42604 473.4 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="348.56698" y="317.123077" transform="rotate(-0 348.56698 317.123077)">18th century</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_22">
+    <path d="M 574.01396 473.4 
+L 678.87302 473.4 
+L 678.87302 323.123077 
+L 574.01396 323.123077 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_14">
+     <g id="line2d_54">
+      <path d="M 574.01396 473.4 
+L 574.01396 323.123077 
+" clip-path="url(#p89eee8dd09)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_55"/>
+     <g id="text_39">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="574.01396" y="487.4" transform="rotate(-0 574.01396 487.4)">0</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_56">
+      <path d="M 620.463156 473.4 
+L 620.463156 323.123077 
+" clip-path="url(#p89eee8dd09)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_57"/>
+     <g id="text_40">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="620.463156" y="487.4" transform="rotate(-0 620.463156 487.4)">20</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_58">
+      <path d="M 666.912352 473.4 
+L 666.912352 323.123077 
+" clip-path="url(#p89eee8dd09)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_59"/>
+     <g id="text_41">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="666.912352" y="487.4" transform="rotate(-0 666.912352 487.4)">40</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_19">
+     <g id="line2d_60"/>
+     <g id="text_42">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="570.51396" y="463.250549" transform="rotate(-0 570.51396 463.250549)">Leipzig University</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_61"/>
+     <g id="text_43">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="570.51396" y="438.854945" transform="rotate(-0 570.51396 438.854945)">University of Göttingen</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_62"/>
+     <g id="text_44">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="570.51396" y="414.459341" transform="rotate(-0 570.51396 414.459341)">ETH Zurich</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_63"/>
+     <g id="text_45">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="570.51396" y="390.063736" transform="rotate(-0 570.51396 390.063736)">Frederick William Unive…</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_64"/>
+     <g id="text_46">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="570.51396" y="365.668132" transform="rotate(-0 570.51396 365.668132)">University of Cambridge</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_65"/>
+     <g id="text_47">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="570.51396" y="341.272527" transform="rotate(-0 570.51396 341.272527)">École polytechnique</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_23">
+    <path d="M 574.01396 466.569231 
+L 639.042834 466.569231 
+L 639.042834 451.931868 
+L 574.01396 451.931868 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 574.01396 442.173626 
+L 639.042834 442.173626 
+L 639.042834 427.536264 
+L 574.01396 427.536264 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 574.01396 417.778022 
+L 643.687754 417.778022 
+L 643.687754 403.140659 
+L 574.01396 403.140659 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 574.01396 393.382418 
+L 646.010214 393.382418 
+L 646.010214 378.745055 
+L 574.01396 378.745055 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 574.01396 368.986813 
+L 666.912352 368.986813 
+L 666.912352 354.349451 
+L 574.01396 354.349451 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 574.01396 344.591209 
+L 673.879732 344.591209 
+L 673.879732 329.953846 
+L 574.01396 329.953846 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 574.01396 344.591209 
+L 673.879732 344.591209 
+L 673.879732 329.953846 
+L 574.01396 329.953846 
+z
+" clip-path="url(#p89eee8dd09)" style="fill: #e4602a"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 574.01396 473.4 
+L 678.87302 473.4 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="574.01396" y="317.123077" transform="rotate(-0 574.01396 317.123077)">19th century</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_31">
+    <path d="M 799.46094 473.4 
+L 904.32 473.4 
+L 904.32 323.123077 
+L 799.46094 323.123077 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_17">
+     <g id="line2d_66">
+      <path d="M 799.46094 473.4 
+L 799.46094 323.123077 
+" clip-path="url(#p445b8dfee9)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_67"/>
+     <g id="text_49">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="799.46094" y="487.4" transform="rotate(-0 799.46094 487.4)">0</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_68">
+      <path d="M 841.776945 473.4 
+L 841.776945 323.123077 
+" clip-path="url(#p445b8dfee9)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_69"/>
+     <g id="text_50">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="841.776945" y="487.4" transform="rotate(-0 841.776945 487.4)">100</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_70">
+      <path d="M 884.09295 473.4 
+L 884.09295 323.123077 
+" clip-path="url(#p445b8dfee9)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_71"/>
+     <g id="text_51">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="884.09295" y="487.4" transform="rotate(-0 884.09295 487.4)">200</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_25">
+     <g id="line2d_72"/>
+     <g id="text_52">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="795.96094" y="463.250549" transform="rotate(-0 795.96094 463.250549)">Institute for Advanced…</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_73"/>
+     <g id="text_53">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="795.96094" y="438.854945" transform="rotate(-0 795.96094 438.854945)">Lomonosov Moscow State…</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_74"/>
+     <g id="text_54">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="795.96094" y="414.459341" transform="rotate(-0 795.96094 414.459341)">Harvard University</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_75"/>
+     <g id="text_55">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="795.96094" y="390.063736" transform="rotate(-0 795.96094 390.063736)">Princeton University</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_76"/>
+     <g id="text_56">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="795.96094" y="365.668132" transform="rotate(-0 795.96094 365.668132)">Massachusetts Institute…</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_77"/>
+     <g id="text_57">
+      <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="795.96094" y="341.272527" transform="rotate(-0 795.96094 341.272527)">UC Berkeley</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_32">
+    <path d="M 799.46094 466.569231 
+L 870.974988 466.569231 
+L 870.974988 451.931868 
+L 799.46094 451.931868 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 799.46094 442.173626 
+L 877.322389 442.173626 
+L 877.322389 427.536264 
+L 799.46094 427.536264 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 799.46094 417.778022 
+L 881.130829 417.778022 
+L 881.130829 403.140659 
+L 799.46094 403.140659 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 799.46094 393.382418 
+L 883.24663 393.382418 
+L 883.24663 378.745055 
+L 799.46094 378.745055 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 799.46094 368.986813 
+L 891.709831 368.986813 
+L 891.709831 354.349451 
+L 799.46094 354.349451 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 799.46094 344.591209 
+L 899.326711 344.591209 
+L 899.326711 329.953846 
+L 799.46094 329.953846 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 799.46094 344.591209 
+L 899.326711 344.591209 
+L 899.326711 329.953846 
+L 799.46094 329.953846 
+z
+" clip-path="url(#p445b8dfee9)" style="fill: #e4602a"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 799.46094 473.4 
+L 904.32 473.4 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 10px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="799.46094" y="317.123077" transform="rotate(-0 799.46094 317.123077)">20th century</text>
+   </g>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 17px; font-family: 'Iowan Old Style', 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #1d1b18" x="7.2" y="24.814258" transform="rotate(-0 7.2 24.814258)">From Paris and Göttingen to the United States</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="7.2" y="46.86" transform="rotate(-0 7.2 46.86)">Employer (P108) of 9,542 mathematicians; undated jobs placed at birth + 35 years</text>
+  </g>
+  <g id="text_61">
+   <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b9b2a6" x="7.2" y="523.752" transform="rotate(-0 7.2 523.752)">Source: Wikidata (CC0), Wikimedia pageviews</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p52e9ff6d0f">
+   <rect x="123.12" y="63.144" width="781.2" height="165.304615"/>
+  </clipPath>
+  <clipPath id="p8ef930b44a">
+   <rect x="123.12" y="323.123077" width="104.85906" height="150.276923"/>
+  </clipPath>
+  <clipPath id="p17e99ea666">
+   <rect x="348.56698" y="323.123077" width="104.85906" height="150.276923"/>
+  </clipPath>
+  <clipPath id="p89eee8dd09">
+   <rect x="574.01396" y="323.123077" width="104.85906" height="150.276923"/>
+  </clipPath>
+  <clipPath id="p445b8dfee9">
+   <rect x="799.46094" y="323.123077" width="104.85906" height="150.276923"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Mathematicians' Atlas: a knowledge graph of 14,000 mathematicians</title>
+    <meta name="description" content="Who trained whom, where mathematics moved, and who history overlooked: an interactive Wikidata knowledge graph of mathematicians." />
+    <meta property="og:title" content="The Mathematicians' Atlas" />
+    <meta property="og:description" content="An interactive knowledge graph of 14,000 mathematicians built from Wikidata: family trees, migration, networks and the overlooked." />
+    <meta property="og:image" content="og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <script>
+      // apply the saved theme before first paint (no flash)
+      try {
+        const t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

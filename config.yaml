@@ -1,0 +1,44 @@
+# mathkg pipeline configuration
+http:
+  # Wikimedia asks for a descriptive User-Agent with contact info.
+  user_agent: "mathkg/0.1 (https://github.com/ekuelkpodar/mathkg) python-requests"
+  max_retries: 8
+  backoff_base_s: 2.0      # exponential backoff: base * 2**attempt (capped), Retry-After wins if present
+  backoff_cap_s: 120.0
+  timeout_s: 120
+  # Minimum seconds between requests, per host.
+  min_interval_s:
+    query.wikidata.org: 60.0     # WDQS is in outage-mode rate limiting (1 req/min); normally 1.0
+    www.wikidata.org: 1.0
+    wikimedia.org: 1.0
+    en.wikipedia.org: 1.0
+
+wikidata:
+  occupation: Q170790            # mathematician
+  entity_batch_size: 50          # wbgetentities hard limit for non-bot clients
+  sparql_batch_size: 200         # VALUES batch size for SPARQL lookups
+  # QID numeric ranges used to page the full list without a large OFFSET.
+  qid_pages: [[0, 1000000], [1000000, 20000000], [20000000, 60000000], [60000000, 9999999999]]
+  ancestor_closure_max_depth: 25 # follow doctoral advisors outside the set to complete lineages
+
+wikipedia:
+  pageviews_months: 12
+  # The per-article REST endpoint has no batch mode and may be throttled; cap the time spent
+  # per run (cached responses are free, so later runs resume). Blank = no limit.
+  monthly_budget_minutes: 20
+
+paths:
+  seed_csv: data/raw/mathematician.csv
+  cache: data/cache
+  processed: data/processed
+  reports: reports
+  web_data: web/public/data
+  # Phase 6: sibling discipline CSVs (Wikidata QID column auto-detected). Leave blank to skip.
+  siblings:
+    physics: ../PhysicsWikiKnowledge-graph/data/raw/physicists.csv
+    chemistry: ../chemist/data/raw/chemist.csv
+    biology: ../BiologyWikiKnowledge-graph/data/raw/biologist.csv
+
+llm:
+  # Provider and model come from env (.env): MATHKG_LLM_PROVIDER=anthropic|openai, MATHKG_LLM_MODEL=...
+  max_context_people: 40

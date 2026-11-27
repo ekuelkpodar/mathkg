@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="893.238948pt" height="379.44pt" viewBox="0 0 893.238948 379.44" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T16:53:16.195148</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 379.44 
+L 893.238948 379.44 
+L 893.238948 0 
+L 0 0 
+z
+" style="fill: #faf8f4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.164818 309.738 
+L 354.505754 309.738 
+L 354.505754 89.828 
+L 43.164818 89.828 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 43.164818 309.738 
+L 43.164818 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="43.164818" y="323.738" transform="rotate(-0 43.164818 323.738)">1700</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 92.584014 309.738 
+L 92.584014 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="92.584014" y="323.738" transform="rotate(-0 92.584014 323.738)">1750</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 142.00321 309.738 
+L 142.00321 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="142.00321" y="323.738" transform="rotate(-0 142.00321 323.738)">1800</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 191.422407 309.738 
+L 191.422407 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="191.422407" y="323.738" transform="rotate(-0 191.422407 323.738)">1850</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 240.841603 309.738 
+L 240.841603 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="240.841603" y="323.738" transform="rotate(-0 240.841603 323.738)">1900</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 290.260799 309.738 
+L 290.260799 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="290.260799" y="323.738" transform="rotate(-0 290.260799 323.738)">1950</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 339.679995 309.738 
+L 339.679995 89.828 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="339.679995" y="323.738" transform="rotate(-0 339.679995 323.738)">2000</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 43.164818 299.742091 
+L 354.505754 299.742091 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="39.664818" y="304.992091" transform="rotate(-0 39.664818 304.992091)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 43.164818 253.237518 
+L 354.505754 253.237518 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_9">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="39.664818" y="258.487518" transform="rotate(-0 39.664818 258.487518)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 43.164818 206.732945 
+L 354.505754 206.732945 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_10">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="39.664818" y="211.982945" transform="rotate(-0 39.664818 211.982945)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 43.164818 160.228373 
+L 354.505754 160.228373 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="39.664818" y="165.478373" transform="rotate(-0 39.664818 165.478373)">30</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 43.164818 113.7238 
+L 354.505754 113.7238 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_12">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="39.664818" y="118.9738" transform="rotate(-0 39.664818 118.9738)">40</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="19.641818" y="199.783" transform="rotate(-90 19.641818 199.783)">% of mathematicians born that decade</text>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 43.164818 299.742091 
+L 53.048657 299.742091 
+L 62.932497 299.742091 
+L 72.816336 299.742091 
+L 82.700175 299.742091 
+L 92.584014 299.742091 
+L 102.467854 299.742091 
+L 112.351693 293.541481 
+L 122.235532 280.888886 
+L 132.119371 275.266 
+L 142.00321 276.681972 
+L 151.88705 287.610463 
+L 161.770889 275.103907 
+L 171.654728 267.29704 
+L 181.538567 238.492166 
+L 191.422407 237.172302 
+L 201.306246 211.997614 
+L 211.190085 211.613892 
+L 221.073924 180.384108 
+L 230.957763 184.042308 
+L 240.841603 168.523048 
+L 250.725442 165.18886 
+L 260.609281 150.999141 
+L 270.49312 137.763989 
+L 280.37696 152.212144 
+L 290.260799 143.869819 
+L 300.144638 141.838366 
+L 310.028477 125.564448 
+L 319.912316 122.797863 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 43.164818 299.742091 
+L 53.048657 299.742091 
+L 62.932497 299.742091 
+L 72.816336 284.066392 
+L 82.700175 293.371601 
+L 92.584014 294.334582 
+L 102.467854 293.283122 
+L 112.351693 299.742091 
+L 122.235532 293.457689 
+L 132.119371 291.583394 
+L 142.00321 295.898738 
+L 151.88705 291.654339 
+L 161.770889 287.422999 
+L 171.654728 297.038337 
+L 181.538567 288.399512 
+L 191.422407 294.668865 
+L 201.306246 289.505235 
+L 211.190085 290.251362 
+L 221.073924 287.355885 
+L 230.957763 277.276114 
+L 240.841603 279.345348 
+L 250.725442 269.359103 
+L 260.609281 277.341044 
+L 270.49312 264.561327 
+L 280.37696 274.152826 
+L 290.260799 267.603478 
+L 300.144638 266.043125 
+L 310.028477 262.847319 
+L 319.912316 265.714355 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 43.164818 286.642211 
+L 53.048657 273.906217 
+L 62.932497 299.742091 
+L 72.816336 273.615926 
+L 82.700175 267.889644 
+L 92.584014 288.927074 
+L 102.467854 293.283122 
+L 112.351693 293.541481 
+L 122.235532 280.888886 
+L 132.119371 287.504045 
+L 142.00321 284.368678 
+L 151.88705 279.522711 
+L 161.770889 272.024134 
+L 171.654728 288.927074 
+L 181.538567 263.445839 
+L 191.422407 252.39198 
+L 201.306246 207.61039 
+L 211.190085 200.767344 
+L 221.073924 175.880033 
+L 230.957763 171.686021 
+L 240.841603 152.885545 
+L 250.725442 151.547519 
+L 260.609281 148.759037 
+L 270.49312 127.869399 
+L 280.37696 142.55089 
+L 290.260799 126.514968 
+L 300.144638 124.507469 
+L 310.028477 99.823909 
+L 319.912316 113.7238 
+" clip-path="url(#pf3a7367610)" style="fill: none; stroke: #00b894; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.164818 309.738 
+L 354.505754 309.738 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1b18" x="322.877468" y="125.809363" transform="rotate(-0 322.877468 125.809363)">Gauss 38%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1b18" x="322.877468" y="268.725855" transform="rotate(-0 322.877468 268.725855)">Euler 7%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1b18" x="322.877468" y="110.815499" transform="rotate(-0 322.877468 110.815499)">Leibniz 40%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="43.164818" y="83.828" transform="rotate(-0 43.164818 83.828)">Academic descendants, by birth decade</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 569.728542 309.738 
+L 866.243719 309.738 
+L 866.243719 89.828 
+L 569.728542 89.828 
+z
+" style="fill: #faf8f4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_28">
+      <path d="M 569.728542 309.738 
+L 569.728542 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+     <g id="text_18">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="569.728542" y="323.738" transform="rotate(-0 569.728542 323.738)">0</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_30">
+      <path d="M 610.626665 309.738 
+L 610.626665 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_19">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="610.626665" y="323.738" transform="rotate(-0 610.626665 323.738)">20,000</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_32">
+      <path d="M 651.524789 309.738 
+L 651.524789 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_20">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="651.524789" y="323.738" transform="rotate(-0 651.524789 323.738)">40,000</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_34">
+      <path d="M 692.422912 309.738 
+L 692.422912 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35"/>
+     <g id="text_21">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="692.422912" y="323.738" transform="rotate(-0 692.422912 323.738)">60,000</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_36">
+      <path d="M 733.321035 309.738 
+L 733.321035 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37"/>
+     <g id="text_22">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="733.321035" y="323.738" transform="rotate(-0 733.321035 323.738)">80,000</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_38">
+      <path d="M 774.219158 309.738 
+L 774.219158 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39"/>
+     <g id="text_23">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="774.219158" y="323.738" transform="rotate(-0 774.219158 323.738)">100,000</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_40">
+      <path d="M 815.117282 309.738 
+L 815.117282 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41"/>
+     <g id="text_24">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="815.117282" y="323.738" transform="rotate(-0 815.117282 323.738)">120,000</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_42">
+      <path d="M 856.015405 309.738 
+L 856.015405 89.828 
+" clip-path="url(#p640d71d9fb)" style="fill: none; stroke: #e6e1d8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43"/>
+     <g id="text_25">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="856.015405" y="323.738" transform="rotate(-0 856.015405 323.738)">140,000</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5f5a52" x="717.98613" y="342.081" transform="rotate(-0 717.98613 342.081)">academic descendants in Wikidata</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_44"/>
+     <g id="text_27">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="300.75306" transform="rotate(-0 566.228542 300.75306)">Paul Wittich</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_45"/>
+     <g id="text_28">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="287.078765" transform="rotate(-0 566.228542 287.078765)">Gemma Frisius</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_46"/>
+     <g id="text_29">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="273.404471" transform="rotate(-0 566.228542 273.404471)">Valentin Thau</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_47"/>
+     <g id="text_30">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="259.730177" transform="rotate(-0 566.228542 259.730177)">Abraham Gotthelf Kästner</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_48"/>
+     <g id="text_31">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="246.055883" transform="rotate(-0 566.228542 246.055883)">Christian August Hausen</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_49"/>
+     <g id="text_32">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="232.381588" transform="rotate(-0 566.228542 232.381588)">Johann Andreas Planer</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_50"/>
+     <g id="text_33">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="218.707294" transform="rotate(-0 566.228542 218.707294)">Johann Christoph Wichmannshausen</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_51"/>
+     <g id="text_34">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="205.033" transform="rotate(-0 566.228542 205.033)">Rudolf Jakob Camerarius</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_52"/>
+     <g id="text_35">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="191.358706" transform="rotate(-0 566.228542 191.358706)">Otto Mencke</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_53"/>
+     <g id="text_36">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="177.684412" transform="rotate(-0 566.228542 177.684412)">Elias Rudolph Camerarius Sr.</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_54"/>
+     <g id="text_37">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="164.010117" transform="rotate(-0 566.228542 164.010117)">Georg Balthasar Metzger</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_55"/>
+     <g id="text_38">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="150.335823" transform="rotate(-0 566.228542 150.335823)">Rudolph Snellius</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_56"/>
+     <g id="text_39">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="136.661529" transform="rotate(-0 566.228542 136.661529)">Vittorino da Feltre</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_57"/>
+     <g id="text_40">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="122.987235" transform="rotate(-0 566.228542 122.987235)">Jakob Thomasius</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_58"/>
+     <g id="text_41">
+      <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #5f5a52" x="566.228542" y="109.31294" transform="rotate(-0 566.228542 109.31294)">Friedrich Leibnütz</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 569.728542 299.742091 
+L 808.086894 299.742091 
+L 808.086894 291.264028 
+L 569.728542 291.264028 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 569.728542 286.067797 
+L 808.095074 286.067797 
+L 808.095074 277.589734 
+L 569.728542 277.589734 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 569.728542 272.393502 
+L 808.099164 272.393502 
+L 808.099164 263.91544 
+L 569.728542 263.91544 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 569.728542 258.719208 
+L 820.546507 258.719208 
+L 820.546507 250.241146 
+L 569.728542 250.241146 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 569.728542 245.044914 
+L 820.552642 245.044914 
+L 820.552642 236.566852 
+L 569.728542 236.566852 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 569.728542 231.37062 
+L 820.554687 231.37062 
+L 820.554687 222.892557 
+L 569.728542 222.892557 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 569.728542 217.696325 
+L 820.554687 217.696325 
+L 820.554687 209.218263 
+L 569.728542 209.218263 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 569.728542 204.022031 
+L 820.556732 204.022031 
+L 820.556732 195.543969 
+L 569.728542 195.543969 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 569.728542 190.347737 
+L 820.558777 190.347737 
+L 820.558777 181.869675 
+L 569.728542 181.869675 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 569.728542 176.673443 
+L 824.673128 176.673443 
+L 824.673128 168.19538 
+L 569.728542 168.19538 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 569.728542 162.999148 
+L 824.675173 162.999148 
+L 824.675173 154.521086 
+L 569.728542 154.521086 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 569.728542 149.324854 
+L 838.508963 149.324854 
+L 838.508963 140.846792 
+L 569.728542 140.846792 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 569.728542 135.65056 
+L 839.588674 135.65056 
+L 839.588674 127.172498 
+L 569.728542 127.172498 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 569.728542 121.976266 
+L 852.121903 121.976266 
+L 852.121903 113.498203 
+L 569.728542 113.498203 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 569.728542 108.301972 
+L 852.123948 108.301972 
+L 852.123948 99.823909 
+L 569.728542 99.823909 
+z
+" clip-path="url(#p640d71d9fb)" style="fill: #b9b2a6"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 569.728542 309.738 
+L 866.243719 309.738 
+" style="fill: none; stroke: #e6e1d8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="808.086894" y="298.19756" transform="rotate(-0 808.086894 298.19756)"> 116,562</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="808.095074" y="284.523265" transform="rotate(-0 808.095074 284.523265)"> 116,566</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="808.099164" y="270.848971" transform="rotate(-0 808.099164 270.848971)"> 116,568</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="820.546507" y="257.174677" transform="rotate(-0 820.546507 257.174677)"> 122,655</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="820.552642" y="243.500383" transform="rotate(-0 820.552642 243.500383)"> 122,658</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="820.554687" y="229.826088" transform="rotate(-0 820.554687 229.826088)"> 122,659</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="820.554687" y="216.151794" transform="rotate(-0 820.554687 216.151794)"> 122,659</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="820.556732" y="202.4775" transform="rotate(-0 820.556732 202.4775)"> 122,660</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="820.558777" y="188.803206" transform="rotate(-0 820.558777 188.803206)"> 122,661</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="824.673128" y="175.128912" transform="rotate(-0 824.673128 175.128912)"> 124,673</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="824.675173" y="161.454617" transform="rotate(-0 824.675173 161.454617)"> 124,674</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="838.508963" y="147.780323" transform="rotate(-0 838.508963 147.780323)"> 131,439</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="839.588674" y="134.106029" transform="rotate(-0 839.588674 134.106029)"> 131,967</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="852.121903" y="120.431735" transform="rotate(-0 852.121903 120.431735)"> 138,096</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="852.123948" y="106.75744" transform="rotate(-0 852.123948 106.75744)"> 138,097</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 11px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="569.728542" y="83.828" transform="rotate(-0 569.728542 83.828)">Largest academic families</text>
+   </g>
+  </g>
+  <g id="text_58">
+   <text style="font-size: 17px; font-family: 'Iowan Old Style', 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #1d1b18" x="7.2" y="24.814258" transform="rotate(-0 7.2 24.814258)">40% of mathematicians born in the 1980s have a doctoral line back to Leibniz</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 10.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f5a52" x="7.2" y="46.86" transform="rotate(-0 7.2 46.86)">Doctoral-advisor links (P184/P185) across Wikidata · 294,391 people, 340,767 links</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 8px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b9b2a6" x="7.2" y="369.312" transform="rotate(-0 7.2 369.312)">Source: Wikidata (CC0), Wikimedia pageviews</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf3a7367610">
+   <rect x="43.164818" y="89.828" width="311.340936" height="219.91"/>
+  </clipPath>
+  <clipPath id="p640d71d9fb">
+   <rect x="569.728542" y="89.828" width="296.515177" height="219.91"/>
+  </clipPath>
+ </defs>
+</svg>

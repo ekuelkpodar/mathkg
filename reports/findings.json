@@ -1,0 +1,218 @@
+{
+ "gender": {
+  "people_with_gender": 14430,
+  "gender_fill_pct": 100.0,
+  "pct_women_overall": 16.3,
+  "pct_women_born_1950_plus": 26.4,
+  "pct_women_born_before_1900": 5.4,
+  "last_decade": {
+   "decade": 1990,
+   "pct": 32.5,
+   "n": 40
+  },
+  "other_genders": 10
+ },
+ "eponyms": {
+  "named_items": 11458,
+  "people_with_eponyms": 3240,
+  "top_eponyms": [
+   {
+    "name": "Albert Einstein (1879–1955)",
+    "things": 281
+   },
+   {
+    "name": "Leonardo da Vinci (1452–1519)",
+    "things": 250
+   },
+   {
+    "name": "Nicolaus Copernicus (1473–1543)",
+    "things": 221
+   },
+   {
+    "name": "Galileo Galilei (1564–1642)",
+    "things": 174
+   },
+   {
+    "name": "Blaise Pascal (1623–1662)",
+    "things": 151
+   }
+  ],
+  "prize_ages": {
+   "Abel": {
+    "count": 29.0,
+    "min": 63.0,
+    "50%": 77.0,
+    "max": 90.0
+   },
+   "Fields": {
+    "count": 68.0,
+    "min": 28.0,
+    "50%": 37.0,
+    "max": 40.0
+   },
+   "Wolf": {
+    "count": 67.0,
+    "min": 50.0,
+    "50%": 69.0,
+    "max": 90.0
+   }
+  },
+  "prize_closeness": {
+   "Abel": {
+    "winners_in_graph": 29,
+    "median_distance": 8.0,
+    "pct_within_4": 5.2,
+    "baseline_median": 10.0,
+    "baseline_pct_within_4": 0.7
+   },
+   "Fields": {
+    "winners_in_graph": 68,
+    "median_distance": 9.0,
+    "pct_within_4": 4.0,
+    "baseline_median": 10.0,
+    "baseline_pct_within_4": 0.5
+   },
+   "Wolf": {
+    "winners_in_graph": 68,
+    "median_distance": 7.0,
+    "pct_within_4": 7.8,
+    "baseline_median": 9.0,
+    "baseline_pct_within_4": 1.4
+   }
+  }
+ },
+ "genealogy": {
+  "lineage_graph_people": 294391,
+  "lineage_graph_links": 340767,
+  "roster_in_graph": 9179,
+  "pct_roster_in_graph": 63.6,
+  "giant_component": 291989,
+  "giant_roster_members": 8733,
+  "max_generation": 32,
+  "median_generation_roster": 22.0,
+  "longest_chain_length": 36,
+  "patriarchs": {
+   "Gauss": {
+    "qid": "Q6722",
+    "descendants_all": 98431,
+    "roster_descendants": 3596,
+    "pct_of_roster": 24.91,
+    "pct_of_roster_in_graph": 39.18
+   },
+   "Euler": {
+    "qid": "Q7604",
+    "descendants_all": 16577,
+    "roster_descendants": 685,
+    "pct_of_roster": 4.74,
+    "pct_of_roster_in_graph": 7.46
+   },
+   "Leibniz": {
+    "qid": "Q9047",
+    "descendants_all": 102630,
+    "roster_descendants": 3870,
+    "pct_of_roster": 26.81,
+    "pct_of_roster_in_graph": 42.16
+   }
+  },
+  "pct_roster_any_patriarch": 32.58,
+  "patriarchs_incl_informal_pct": {
+   "Gauss": 27.64,
+   "Euler": 30.03,
+   "Leibniz": 32.53
+  }
+ },
+ "migration": {
+  "people_with_jobs": 9542,
+  "appointments": 20060,
+  "pct_year_imputed": 50.8,
+  "pct_worked_abroad": 43.7,
+  "abroad_by_century": {
+   "16": 51.0,
+   "17": 39.7,
+   "18": 36.6,
+   "19": 32.9,
+   "20": 43.3,
+   "21": 58.1
+  },
+  "leader_by_decade": {
+   "1640": "Italy",
+   "1740": "Germany",
+   "1760": "Germany",
+   "1770": "Germany",
+   "1780": "Germany",
+   "1790": "France",
+   "1800": "France",
+   "1810": "France",
+   "1820": "Germany",
+   "1830": "France",
+   "1840": "France",
+   "1850": "France",
+   "1860": "Germany",
+   "1870": "Germany",
+   "1880": "United Kingdom",
+   "1890": "United States",
+   "1900": "United States",
+   "1910": "United States",
+   "1920": "United States",
+   "1930": "United States",
+   "1940": "United States",
+   "1950": "United States",
+   "1960": "United States",
+   "1970": "United States",
+   "1980": "United States",
+   "1990": "United States",
+   "2000": "United States",
+   "2010": "United States",
+   "2020": "United States"
+  },
+  "us_first_leads": 1890,
+  "top_center_by_century": {
+   "16": "University of Wittenberg",
+   "17": "Collège de France",
+   "18": "École polytechnique",
+   "19": "École polytechnique",
+   "20": "University of California, Berkeley",
+   "21": "Massachusetts Institute of Technology"
+  }
+ },
+ "institutions": {
+  "institutions": 1469,
+  "links": 6991,
+  "communities": 27,
+  "modularity": 0.6,
+  "top_pagerank": [
+   "University of Cambridge",
+   "Harvard University",
+   "Princeton University",
+   "Massachusetts Institute of Technology",
+   "Lomonosov Moscow State University"
+  ],
+  "top_bridges": [
+   "Harvard University",
+   "University of Göttingen",
+   "University of Cambridge",
+   "Massachusetts Institute of Technology",
+   "University of Paris"
+  ]
+ },
+ "fame": {
+  "people": 14429,
+  "spearman_rho": 0.306,
+  "overlooked_top5": [
+   "Johann Schröder (1925–2007)",
+   "María Ángeles Gil Álvarez (1953–)",
+   "Dimitrie D. Stancu (1927–2014)",
+   "Friedrich Wilhelm Schäfke (1922–2010)",
+   "Yurii Mitropolskiy (1917–2008)"
+  ],
+  "peripheral_top5": [
+   "Levent Alpöge (1992–)",
+   "Leonardo da Vinci (1452–1519)",
+   "Ada Lovelace (1815–1852)",
+   "Julien Chaumond",
+   "Danica McKellar (1975–)"
+  ],
+  "median_pageviews": 129,
+  "attention_window": "60 days"
+ }
+}

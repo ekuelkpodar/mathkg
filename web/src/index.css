@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "@fontsource-variable/newsreader";
+@import "@fontsource-variable/inter";
+
+/* ---- design tokens: paper + ink + one accent. Light and dark are each chosen, not inverted. */
+:root {
+  color-scheme: light;
+  --paper: #faf8f4;
+  --paper-2: #f2eee6;
+  --ink: #1d1b18;
+  --ink-2: #5f5a52;
+  --ink-3: #8a8378;
+  --rule: #e2ddd3;
+  --accent: #e4602a;       /* marks */
+  --accent-ink: #b3441a;   /* text/links: 4.9:1 on paper */
+  --series-2: #257de0;
+  --series-3: #00b894;
+  --muted-mark: #c4bdb1;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --paper: #141311; --paper-2: #1d1b18; --ink: #ece7df; --ink-2: #b2aa9d; --ink-3: #847c70;
+    --rule: #2e2b26; --accent: #f0804c; --accent-ink: #f59a6c; --series-2: #338ced; --series-3: #00a888;
+    --muted-mark: #4a453e; --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #141311; --paper-2: #1d1b18; --ink: #ece7df; --ink-2: #b2aa9d; --ink-3: #847c70;
+  --rule: #2e2b26; --accent: #f0804c; --accent-ink: #f59a6c; --series-2: #338ced; --series-3: #00a888;
+  --muted-mark: #4a453e; --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
+}
+
+@theme {
+  --font-serif: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Inter Variable", "Avenir Next", system-ui, sans-serif;
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+}
+
+@layer base {
+  html { background: var(--paper); color: var(--ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; font-feature-settings: "cv11", "ss01"; }
+  h1, h2, h3, .serif { font-family: var(--font-serif); font-optical-sizing: auto; letter-spacing: -0.01em; }
+  a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  ::selection { background: color-mix(in oklab, var(--accent) 30%, transparent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+}
+
+/* components sit below utilities, so utility classes can override them */
+@layer components {
+  .skip-link { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--ink); color: var(--paper); padding: 8px 12px; border-radius: 6px; }
+  .skip-link:focus { left: 8px; }
+  .num { font-variant-numeric: tabular-nums; }
+  .eyebrow { font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+  .card { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; }
+  .btn { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--rule); border-radius: 999px; padding: .4rem .85rem; font-size: .85rem; color: var(--ink); background: var(--paper); transition: border-color .15s, background .15s; }
+  .btn:hover { border-color: var(--ink-3); }
+  .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .input { border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); padding: .55rem .8rem; color: var(--ink); width: 100%; }
+  .input::placeholder { color: var(--ink-3); }
+  select.input { padding-right: 2rem; }
+}
+
+/* reveal-on-scroll: only when motion is allowed */
+.reveal { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Observable Plot inherits the page's type and ink */
+figure.plot svg, .plot svg { font-family: var(--font-sans); color: var(--ink-2); max-width: 100%; height: auto; }
+.plot [aria-label="tip"] { color: var(--ink); }
+.maplibregl-ctrl-attrib { font-size: 10px; }
+
+/* scroll-triggered line drawing for story charts */
+@media (prefers-reduced-motion: no-preference) {
+  .draw-in .plot g[aria-label="line"] path { stroke-dasharray: 4000; stroke-dashoffset: 4000; animation: draw 1.8s cubic-bezier(.4,.1,.2,1) forwards; }
+  .draw-in .plot g[aria-label="bar"] rect { transform-box: fill-box; transform-origin: left; animation: grow .9s cubic-bezier(.4,.1,.2,1) both; }
+}
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes grow { from { transform: scaleX(0); } }

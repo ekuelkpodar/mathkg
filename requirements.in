@@ -1,0 +1,25 @@
+pandas
+pyarrow
+requests
+pyyaml
+networkx
+scipy
+numpy
+scikit-learn
+gensim
+matplotlib
+adjustText
+fastapi
+uvicorn
+python-dotenv
+anthropic
+openai
+rapidfuzz
+jupyter
+nbconvert
+nbformat
+ipykernel
+pytest
+ruff
+tabulate
+playwright==1.65.2  # scripts/screenshots.py, scripts/hero_gif.py
