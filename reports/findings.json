@@ -82,11 +82,11 @@
   }
  },
  "genealogy": {
-  "lineage_graph_people": 294391,
-  "lineage_graph_links": 340767,
+  "lineage_graph_people": 294389,
+  "lineage_graph_links": 340752,
   "roster_in_graph": 9179,
   "pct_roster_in_graph": 63.6,
-  "giant_component": 291989,
+  "giant_component": 291987,
   "giant_roster_members": 8733,
   "max_generation": 32,
   "median_generation_roster": 22.0,

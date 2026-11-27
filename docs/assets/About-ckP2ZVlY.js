@@ -1,4 +1,4 @@
-import{r as e}from"./data-CzHSiXbR.js";import{r as t}from"./format-VmDifwoo.js";import{a as n,t as r}from"./index-wAxULZr5.js";var i=n(),a=`SELECT ?p ?article WHERE {
+import{r as e}from"./data-DT09XyN-.js";import{r as t}from"./format-VmDifwoo.js";import{a as n,t as r}from"./index-Ben84GnK.js";var i=n(),a=`SELECT ?p ?article WHERE {
   ?p wdt:P106 wd:Q170790 .                       # occupation: mathematician
   ?article schema:about ?p ;
            schema:isPartOf <https://en.wikipedia.org/> .

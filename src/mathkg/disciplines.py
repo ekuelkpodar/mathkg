@@ -82,12 +82,11 @@ def main() -> None:
             "awards": len(c.get("P166", [])),
             "students": len(c.get("P185", [])),
         }
-    pv_path = cfg.processed / "pageviews.parquet"
-    people = pd.read_parquet(cfg.processed / "people.parquet")[["qid", "wikipedia_title"]]
-    pv = {}
-    if pv_path.exists():
-        views = pd.read_parquet(pv_path).groupby("wikipedia_title").views.sum()
-        pv = dict(zip(people.qid, people.wikipedia_title.map(views), strict=True))
+    # same attention source (12-month or 60-day window) as the analyses
+    from .analysis.common import Context
+
+    people = Context().people
+    pv = people.set_index("qid").pageviews.dropna().to_dict()
 
     poly = [q for q, ds in disc_of.items() if len(ds) >= 2 and q in info]
     poly.sort(key=lambda q: (-len(disc_of[q]), -(pv.get(q) or 0), -info[q]["awards"]))
@@ -96,7 +95,7 @@ def main() -> None:
             "qid": q,
             "name": info[q]["name"],
             "disciplines": sorted(disc_of[q]),
-            "pageviews": int(pv.get(q) or 0),
+            "pageviews": int(pv.get(q, 0)),
         }
         for q in poly[:60]
     ]

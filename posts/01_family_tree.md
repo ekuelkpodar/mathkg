@@ -2,7 +2,7 @@
 
 **Hook:** The longest teacher-to-student chain in Wikidata starts with a schoolmaster born in 1378 and runs, 27 generations later, through Leonard Kleinrock, one of the fathers of the internet.
 
-I followed every doctoral-advisor link in Wikidata: 340,767 links connecting 294,391 people. Almost all of them (291,989) fall into one single connected family.
+I followed every doctoral-advisor link in Wikidata: 340,752 links connecting 294,389 people. Almost all of them (291,987) fall into one single connected family.
 
 The longest unbroken chain runs 36 people deep. It starts with Vittorino da Feltre, a Renaissance schoolmaster, passes through Huygens, Leibniz, Laplace, Poisson, Dirichlet, Klein and Sommerfeld, reaches Kleinrock, and continues to researchers working on computer networks today.
 

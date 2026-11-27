@@ -172,8 +172,12 @@ def main() -> None:
     log.info("article info: %d rows", len(info))
     # follow redirects so pageviews are counted on the live article
     resolved = dict(zip(info.wikipedia_title, info.article_title_resolved, strict=True))
+    budget = cfg["wikipedia"].get("monthly_budget_minutes")
     pv = pageviews(
-        client, sorted({resolved.get(t, t) for t in titles}), cfg["wikipedia"]["pageviews_months"]
+        client,
+        sorted({resolved.get(t, t) for t in titles}),
+        cfg["wikipedia"]["pageviews_months"],
+        budget_s=None if budget is None else 60 * float(budget),
     )
     inv = {v: k for k, v in resolved.items()}
     pv["wikipedia_title"] = pv["wikipedia_title"].map(lambda t: inv.get(t, t))
