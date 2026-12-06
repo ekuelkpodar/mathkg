@@ -16,6 +16,7 @@ OUT = Path("assets/screenshots")
 VIEWS = [
     ("story", "#/", 2500),
     ("tree", "#/tree?focus=Q41585", 3500),
+    ("connect", "#/connect?a=Q17714&b=Q83163", 3000),
     ("tree-radial", "#/tree?focus=Q6722&layout=radial", 3500),
     ("network", "#/network", 6000),
     ("network-focus", "#/network?focus=Q41585&color=century", 6000),

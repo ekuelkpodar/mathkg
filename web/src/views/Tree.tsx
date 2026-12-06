@@ -2,11 +2,10 @@ import { hierarchy, tree as d3tree, type HierarchyPointNode } from "d3-hierarchy
 import { useCallback, useEffect, useMemo, useState } from "react";
 import PersonSearch from "../components/PersonSearch";
 import { Loading } from "../components/States";
-import { load, loadPerson, type Person, type Ref } from "../lib/data";
+import { loadPerson, type Person, type Ref } from "../lib/data";
 import { lifespan } from "../lib/format";
 import { href, navigate, useParam } from "../lib/router";
 
-const PATRIARCHS: Ref[] = [["Q6722", "Carl Friedrich Gauss"], ["Q7604", "Leonhard Euler"], ["Q9047", "Gottfried Wilhelm Leibniz"]];
 const MAX_CHILDREN = 24;
 
 interface TNode { q: string; name: string; children?: TNode[]; more?: number; expandable: boolean }
@@ -31,76 +30,6 @@ function build(root: string, dir: "down" | "up", open: Set<string>, depth = 0, s
     if (total > shown.length) node.more = total - shown.length;
   }
   return node;
-}
-
-function bfsPath(g: { q: string[]; e: [number, number][] }, a: string, b: string): number[] | null {
-  const idx = new Map(g.q.map((q, i) => [q, i]));
-  const s = idx.get(a), t = idx.get(b);
-  if (s == null || t == null) return null;
-  const adj: number[][] = g.q.map(() => []);
-  for (const [u, v] of g.e) { adj[u].push(v); adj[v].push(u); }
-  const prev = new Int32Array(g.q.length).fill(-1);
-  prev[s] = s;
-  const queue = [s];
-  for (let i = 0; i < queue.length; i++) {
-    const u = queue[i];
-    if (u === t) break;
-    for (const v of adj[u]) if (prev[v] === -1) { prev[v] = u; queue.push(v); }
-  }
-  if (prev[t] === -1) return null;
-  const path = [t];
-  while (path[path.length - 1] !== s) path.push(prev[path[path.length - 1]]);
-  return path.reverse();
-}
-
-function PathFinder({ from }: { from: Ref | null }) {
-  const [a, setA] = useState<Ref | null>(from);
-  const [b, setB] = useState<Ref | null>(null);
-  const [res, setRes] = useState<{ chain: Ref[] | null; dir: boolean[] } | "loading" | null>(null);
-  useEffect(() => setA(from), [from]);
-  useEffect(() => {
-    if (!a || !b) return;
-    setRes("loading");
-    load<{ q: string[]; n: string[]; e: [number, number][] }>("lineage-graph.json").then((g) => {
-      const path = bfsPath(g, a[0], b[0]);
-      if (!path) return setRes({ chain: null, dir: [] });
-      const edges = new Set(g.e.map(([u, v]) => `${u}>${v}`));
-      setRes({
-        chain: path.map((i) => [g.q[i], g.n[i]] as Ref),
-        dir: path.slice(1).map((v, i) => edges.has(`${path[i]}>${v}`)), // true: left advised right
-      });
-    });
-  }, [a, b]);
-  return (
-    <section className="card p-5" aria-labelledby="pf-h">
-      <h2 id="pf-h" className="serif text-xl mb-1">Path between two mathematicians</h2>
-      <p className="text-sm text-ink-2 mb-4">Shortest chain of advisor–student links, in either direction.</p>
-      <div className="grid sm:grid-cols-2 gap-3 mb-4">
-        <div><p className="text-xs text-ink-3 mb-1">From: <strong className="text-ink">{a?.[1] ?? "–"}</strong></p><PersonSearch label="From mathematician" placeholder="From…" onSelect={(q, n) => setA([q, n])} /></div>
-        <div><p className="text-xs text-ink-3 mb-1">To: <strong className="text-ink">{b?.[1] ?? "–"}</strong></p><PersonSearch label="To mathematician" placeholder="To…" onSelect={(q, n) => setB([q, n])} /></div>
-      </div>
-      <div className="flex flex-wrap gap-2 mb-3 text-sm">
-        <span className="text-ink-3">Quick:</span>
-        {PATRIARCHS.map((r) => <button key={r[0]} type="button" className="btn" onClick={() => setB(r)}>{r[1].split(" ").at(-1)}</button>)}
-      </div>
-      <div aria-live="polite">
-        {res === "loading" && <p className="text-sm text-ink-3">Searching 100k+ links…</p>}
-        {res && res !== "loading" && !res.chain && <p className="text-sm text-ink-2">No chain connects them in Wikidata’s doctoral records.</p>}
-        {res && res !== "loading" && res.chain && (
-          <ol className="text-sm leading-8">
-            <li className="text-ink-3 mb-1">{res.chain.length - 1} links</li>
-            {res.chain.map((r, i) => (
-              <li key={r[0]} className="inline">
-                {i > 0 && <span className="text-accent mx-1.5" title={res.dir[i - 1] ? "advised" : "was advised by"}>{res.dir[i - 1] ? "→" : "←"}</span>}
-                <a href={href(`person/${r[0]}`)}>{r[1]}</a>
-              </li>
-            ))}
-            <li className="text-xs text-ink-3 mt-2 block">→ means “advised”, ← means “was advised by”.</li>
-          </ol>
-        )}
-      </div>
-    </section>
-  );
 }
 
 function TreeSvg({ root, dir, layout, onToggle, highlight }: { root: TNode; dir: "down" | "up"; layout: "tree" | "radial"; onToggle: (q: string) => void; highlight: Set<string> }) {
@@ -269,7 +198,13 @@ export default function Tree() {
             </div>
             {root.nstu ? <TreeSvg root={down!} dir="down" layout={radial ? "radial" : "tree"} onToggle={toggle("down")} highlight={highlight} /> : <p className="text-sm text-ink-3 py-4">No doctoral students recorded in Wikidata.</p>}
           </section>
-          <PathFinder from={[qid, root.name ?? root.n]} />
+          <section className="card p-5 flex flex-wrap items-center gap-x-6 gap-y-3" aria-labelledby="pf-h">
+            <div className="flex-1 min-w-64">
+              <h2 id="pf-h" className="serif text-xl mb-1">How is {root.name ?? root.n} related to someone else?</h2>
+              <p className="text-sm text-ink-2">Find the shortest chain of advisor–student links to any other mathematician, and their nearest shared ancestor.</p>
+            </div>
+            <a className="btn no-underline" href={href("connect", { a: qid })}>Connect to another mathematician →</a>
+          </section>
         </div>
       )}
       <p className="sr-only"><button type="button" onClick={() => navigate(href(`person/${qid}`))}>Open person card</button></p>

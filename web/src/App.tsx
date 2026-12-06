@@ -5,6 +5,7 @@ import { Loading } from "./components/States";
 
 const Story = lazy(() => import("./views/Story"));
 const Tree = lazy(() => import("./views/Tree"));
+const Connect = lazy(() => import("./views/Connect"));
 const Network = lazy(() => import("./views/Network"));
 const MapView = lazy(() => import("./views/MapView"));
 const PersonView = lazy(() => import("./views/Person"));
@@ -16,6 +17,7 @@ const Disciplines = lazy(() => import("./views/Disciplines"));
 const NAV: [string, string][] = [
   ["", "Story"],
   ["tree", "Family tree"],
+  ["connect", "Connect"],
   ["network", "Network"],
   ["map", "Map"],
   ["fame", "Fame vs. influence"],
@@ -40,6 +42,7 @@ export default function App() {
   let page;
   switch (view) {
     case "tree": page = <Tree />; break;
+    case "connect": page = <Connect />; break;
     case "network": page = <Network />; break;
     case "map": page = <MapView />; break;
     case "person": page = <PersonView qid={route.path[1] ?? null} />; break;

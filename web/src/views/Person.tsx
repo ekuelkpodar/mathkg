@@ -78,6 +78,7 @@ export default function PersonView({ qid }: { qid: string | null }) {
           </dl>
           <p className="mt-5 flex flex-wrap gap-2">
             <a className="btn no-underline" href={href("tree", { focus: p.q })}>Family tree</a>
+            <a className="btn no-underline" href={href("connect", { a: p.q })}>Connect to…</a>
             <a className="btn no-underline" href={href("network", { focus: p.q })}>In the network</a>
             {p.wp && <a className="btn no-underline" href={wikipediaUrl(p.wp)}>Wikipedia ↗</a>}
             <a className="btn no-underline" href={wikidataUrl(p.q)}>Wikidata ↗</a>

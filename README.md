@@ -28,7 +28,7 @@ Also in the data: Fields medallists were 28–40 when they won (median 37), Abel
 | **Graph analytics** | Doctoral DAG with exact descendant counts (bit-parallel reachability), generations, institution projection with PageRank / betweenness / Louvain |
 | **Graph ML** | DeepWalk-style node2vec embeddings, advisor link prediction (AUC **0.80** vs. hard negatives where Adamic-Adar scores 0.18), field classification (macro F1 **0.43**, 12 classes), "most similar" index |
 | **GraphRAG** | FastAPI service: entity linking → intent-specific subgraph → LLM answer citing Wikidata QIDs (Anthropic or OpenAI, key from `.env` only); saved answers ship with the static site |
-| **Explorer** | Vite + React + TypeScript + Tailwind, Sigma.js, MapLibre + deck.gl, Observable Plot; static build in `docs/`, state in the URL, light/dark, keyboard and screen-reader friendly |
+| **Explorer** | Vite + React + TypeScript + Tailwind, Sigma.js, MapLibre + deck.gl, Observable Plot; a [Connect](https://ekuelkpodar.github.io/mathkg/#/connect?a=Q17714&b=Q83163) view that finds the shortest advisor chain and nearest shared academic ancestor between any two people; static build in `docs/`, state in the URL, light/dark, keyboard and screen-reader friendly |
 | **Combined science graph** | Mathematics merged with physics, chemistry and biology lists on QID: 2,597 people in two or more disciplines |
 
 ## Architecture
